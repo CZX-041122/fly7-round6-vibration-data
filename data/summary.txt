@@ -1,0 +1,6 @@
+model=round6_gencoord_100hz_omni_identified
+control_rows=5576
+control_dropped=0
+motor_rows=47757
+motor_dropped=0
+write_error=0
